@@ -1,0 +1,67 @@
+.container-grid{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: 1fr 3fr 1fr;
+    /* gap: 20px; */
+    column-gap: 20px;
+    row-gap: 10px;
+    margin-bottom: 50px;
+}
+
+.bg-yellow{
+    background-color: yellow;
+}
+
+.bg-lightskyblue{
+    background-color: lightskyblue;
+}
+
+.bg-green{
+    background-color: green;
+}
+
+.bg-orange{
+    background-color: orange;
+}
+
+
+.container-grid-2{
+    width: 250px;
+    height: 60px;
+    border: 2px solid black;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: 2fr 3fr;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.wrap-3{
+    display: grid;
+    grid-template-areas: 
+    "atas kanan" 
+    "bawah kanan";
+    gap: 10px;
+}
+
+.wrap-3 div{
+    padding: 30px;
+    border: 1px solid black;
+}
+.shell{
+    grid-area: atas;
+    background-color: aqua;
+}
+
+.hero{
+    
+    grid-area: kanan;
+    background-color: yellow;
+}
+
+.footer{
+    
+    grid-area: bawah;
+    background-color: red;
+}
